@@ -49,7 +49,7 @@ If your browser is affected, you can:
 * 选中“第一次保存尝试有问题，我希望跳过它”。这样会始终使用备用方法，解决问题 1.i. 和 1.ii.。但额外复制无法避免。
 * 启用主进程外扩展（如果没有造成问题）。打开`about:config`，设`extensions.webextensions.remote`为`true`。
     * macOS：在 Firefox 57 / macOS 10.9 测试时扩展出错，所以请谨慎使用。
-    * Linux：目前启用主进程外扩展后，[Bug 1406533](https://bugzilla.mozilla.org/show_bug.cgi?id=1406533)导致扩展面板周围出现黑框，所以它是默认禁用的。可以使用以下[userChrome.css](http://tieba.baidu.com/p/5435249203?pid=115305233816)来隐藏黑框（箭头也会隐藏）：
+    * Linux：目前启用主进程外扩展后，[Bug 1406533](https://bugzilla.mozilla.org/show_bug.cgi?id=1406533) 导致扩展面板周围出现黑框，所以它是默认禁用的。可以使用以下 [userChrome.css](http://tieba.baidu.com/p/5435249203?pid=115305233816) 来隐藏黑框（箭头也会隐藏）：
 ```css
 	#widget-overflow[remote=true],
 	#customizationui-widget-panel[remote=true],
