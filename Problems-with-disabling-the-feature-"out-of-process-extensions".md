@@ -1,0 +1,1 @@
+The extension currently has some problems if the Firefox feature "out of process extensions" (webext-oop) is disabled. Webext-oop is enabled by default in Windows but disabled by default in Linux/macOS, so Linux/macOS users are more affected.
