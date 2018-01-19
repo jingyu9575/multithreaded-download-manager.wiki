@@ -1,6 +1,6 @@
 The extension requires access to the internal storage (indexedDB). In Firefox 58 or earlier, if the "always use private browsing" mode is on or "accept cookies from websites" is off, Firefox prevents extensions from using indexedDB, and the extension will not work. Firefox 59 will [fix this](https://bugzilla.mozilla.org/show_bug.cgi?id=1406675).
 
-If your browser are affected, you can customize the settings and create an exception for this extension:
+If your browser is affected, you can customize the settings and create an exception for this extension:
 
 
 Settings → Privacy and Security → History
