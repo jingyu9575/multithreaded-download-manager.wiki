@@ -4,6 +4,8 @@
 
 [1255507](https://bugzilla.mozilla.org/show_bug.cgi?id=1255507): Provide built-in download information from previous sessions, so the downloaded file can still be opened or deleted after Firefox restart.
 
+[1342563](https://bugzilla.mozilla.org/show_bug.cgi?id=1342563): Allow extensions to save files in a specified folder, outside of the default downloads folder.
+
 ### Bugs
 
 [webext-oop](https://bugzilla.mozilla.org/show_bug.cgi?id=webext-oop): The "out of process extensions" feature, currently enabled in Windows but disabled by default in Linux/macOS. Without this feature, this extension has some [[performance and behavior problems|Problems with disabling the feature "out of process extensions"]].
