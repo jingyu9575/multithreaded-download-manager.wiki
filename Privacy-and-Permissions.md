@@ -4,7 +4,7 @@ Required extension permissions:
 
 | Permission | Usage |
 | --- | --- |
-| Access your data on all web sites | To make connections and download files from all web sites. |
+| Access your data for all websites | To make connections and download files from all web sites. |
 | Get data from the clipboard | When creating a new task from the panel's toolbar, the URL in the clipboard is pasted as the default URL. |
 | Download files and read and modify the browser’s download history | <ul><li>After the whole file has been downloaded, the file is saved via the built-in download manager. </li><li>When a task is removed, the corresponding item in the built-in download manager is deleted.</li></ul> |
 | Open files downloaded to your computer | To open the file when double-clicking the completed task, or clicking the "open file" icon. | 
