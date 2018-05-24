@@ -6,6 +6,8 @@
 
 [1342563](https://bugzilla.mozilla.org/show_bug.cgi?id=1342563): Allow extensions to save files in a specified folder, outside of the default downloads folder.
 
+[1457500](https://bugzilla.mozilla.org/show_bug.cgi?id=1457500): Support content handlers in extensions. This may or may not solve the [issue #27](https://github.com/jingyu9575/multithreaded-download-manager/issues/27).
+
 ### Bugs
 
 [webext-oop](https://bugzilla.mozilla.org/show_bug.cgi?id=webext-oop): The "out of process extensions" feature, currently enabled in Windows but disabled by default in Linux/macOS. Without this feature, this extension has some [[performance and behavior problems|Problems with disabling the feature "out of process extensions"]].
