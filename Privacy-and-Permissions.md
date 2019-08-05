@@ -2,6 +2,8 @@
 
 This extension does not collect or upload your data. It has no home server or analytics. The only network connections are for download tasks.
 
+If the "enable specific behaviors for certain websites", the extension may request the description page from the same website of the download (e.g. https://drive.google.com/file/d/.../view for Google Drive files), to get the file name, size, or other metadata. 
+
 Required extension permissions:
 
 | Permission | Usage |
@@ -20,6 +22,8 @@ Required extension permissions:
 <a name="zh-cn">
 
 这个扩展不会收集或上传你的信息，不会连接你没有指定的服务器，也不会“分析”你的活动。唯一的网络连接就是下载任务。
+
+如果“启用特定网站的特殊行为”选项被启用，扩展可能会访问同一网站上下载文件信息页面（例如下载 Google Drive 文件时访问 https://drive.google.com/file/d/.../view），来获取文件名、大小或其他信息。
 
 扩展需要以下权限工作：
 
