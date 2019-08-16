@@ -6,7 +6,7 @@ If the code goes wrong and you cannot access the options page, please right-clic
 
 
 
-#### Custom Theme by @farshad991
+#### Custom Themes by @farshad991
 
 ![Screenshot](https://user-images.githubusercontent.com/8923139/62596337-77172200-b914-11e9-8265-54b4efad0218.png)
 
@@ -47,5 +47,157 @@ body:not(section) {
 
 #toolbar>button {
 	background-color: #E3E4E6;
+}
+```
+
+---
+
+<img src="https://user-images.githubusercontent.com/8923139/63171021-400be380-c06d-11e9-8c4b-b09b2b12a51a.png" width="500">
+
+```css
+body:not(section) {
+	background-color: #F5F6F7;
+}
+
+.summary-row>button:active,
+.summary-row>button:focus,
+#toolbar>button:active,
+#toolbar>button:focus {
+	outline: none !important;
+}
+
+.progress-canvas {
+	background-color: #D5D2C1;
+	filter: brightness(1.1) contrast(0.9);
+	border: 1px solid #A3A08F;
+	border-radius: 3px;
+}
+
+.task {
+	color: #2F2F2F;
+	padding: 10px 8px;
+	border-bottom: 2px solid #E3E4E6;
+}
+
+.task:hover {
+	background-color: #EDEDED;
+}
+
+.summary-row {
+	margin-bottom: 4px;
+}
+
+.summary-row>button {
+	color: #525252;
+	padding: 4px;
+	margin-left: 2px;
+	border-radius: 3px;
+}
+
+.summary-row>button:not([disabled]):hover {
+	background-color: #4285F4;
+}
+
+#toolbar {
+	background-color: #E3E4E6;
+}
+
+#toolbar>button {
+	color: #525252;
+	background-color: #E3E4E6;
+}
+
+button.task-action:hover {
+	color: #FFFFFF;
+}
+
+button.task-action:last-child:hover {
+	background-color: #EA4949;
+	color: #FFFFFF;
+}
+```
+
+---
+
+<img src="https://user-images.githubusercontent.com/8923139/63171247-b9a3d180-c06d-11e9-9bf9-e166713486c7.png" width="500">
+
+Requires dark theme.
+
+```css
+body:not(section) {
+	background-color: #4A4A4F;
+}
+
+.summary-row>button:active,
+.summary-row>button:focus,
+#toolbar>button:active,
+#toolbar>button:focus {
+	outline: none !important;
+}
+
+.progress-canvas {
+	background-color: #323234;
+	border: 1px solid #5A5A5C;
+	border-radius: 3px;
+}
+
+.task {
+	color: #CACACA;
+	padding: 10px 8px;
+	border-bottom: 2px solid #5A5A5C;
+}
+
+.task:hover {
+	background-color: #535358;
+}
+
+.summary-row {
+	margin-bottom: 4px;
+}
+
+.summary-row>button {
+	color: #404040;
+	padding: 4px;
+	margin-left: 2px;
+	border-radius: 3px;
+}
+
+.summary-row>button:not([disabled]):hover {
+	color: #000000;
+	background-color: #4285F4;
+}
+
+#toolbar {
+	background-color: #323234;
+}
+
+#toolbar>button {
+	color: #323234;
+	background-color: #323234;
+}
+
+button.task-action:hover {
+	color: #FFFFFF;
+}
+
+button.task-action:last-child:hover {
+	background-color: #F44242;
+	color: #000000;
+}
+
+.task-form {
+	background-color: #4A4A4F;
+	color: #D8D8D8;
+}
+
+input,
+button {
+	background-color: #3A3A3A;
+	border: 1px solid #323232;
+	color: #D8D8D8;
+}
+
+button:hover {
+	background-color: #494949;
 }
 ```
