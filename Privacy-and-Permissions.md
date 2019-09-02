@@ -2,7 +2,7 @@
 
 This extension does not collect or upload your data. It has no home server or analytics. The only network connections are for download tasks.
 
-If the "enable specific behaviors for certain websites", the extension may request the description page from the same website of the download (e.g. https://drive.google.com/file/d/.../view for Google Drive files), to get the file name, size, or other metadata. 
+If the "enable specific behaviors for certain websites" option is enabled, the extension may request the description page from the same website of the download (e.g. https://drive.google.com/file/d/.../view for Google Drive files), to get the file name, size, or other metadata. 
 
 Required extension permissions:
 
