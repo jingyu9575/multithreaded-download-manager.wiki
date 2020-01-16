@@ -1,5 +1,9 @@
 [中文](#zh-cn)
 
+From version 2.0, the extension can automatically detect and workaround this issue. It's suggested to reset *extensions.webextensions.remote* to default (`true`) in *about:config* to improve performance, but it is not mandatory.
+
+<details>
+<summary>Obsolete documentation</summary>
 The extension currently has some problems if the Firefox feature "out of process extensions" (webext-oop) is disabled. Webext-oop is enabled by default in Windows but disabled by default in Linux/macOS, so Linux/macOS users are more affected.
 
 The symptoms are:
@@ -32,11 +36,17 @@ If your browser is affected, you can:
 		margin: 0 !important;
 	}
 ```
+</details>
 
 ***
 <a name="zh-cn">
 
-# 禁用“主进程外扩展”后出现的问题
+### 禁用“主进程外扩展”后出现的问题
+
+从 2.0 版本开始，扩展可以自动检测并解决这个问题。建议在 *about:config* 中将 *extensions.webextensions.remote* 重置为默认（`true`），但这不是必须的。
+
+<details>
+<summary>旧版文档</summary>
 
 目前如果火狐的“主进程外扩展”功能被禁用，这个扩展会出现一些问题。主进程外扩展在 Windows 下默认启用，但在 Linux/macOS 下默认禁用，所以 Linux/macOS 用户受影响更严重。
 
@@ -70,3 +80,4 @@ If your browser is affected, you can:
 		margin: 0 !important;
 	}
 ```
+</details>
