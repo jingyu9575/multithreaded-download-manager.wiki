@@ -10,9 +10,9 @@
 
 ### Bugs
 
-[webext-oop](https://bugzilla.mozilla.org/show_bug.cgi?id=webext-oop): The "out of process extensions" feature, currently enabled in Windows but disabled by default in Linux/macOS. Without this feature, this extension has some [[performance and behavior problems|Problems with disabling the feature "out of process extensions"]].
+~~[webext-oop](https://bugzilla.mozilla.org/show_bug.cgi?id=webext-oop): The "out of process extensions" feature, currently enabled in Windows but disabled by default in Linux/macOS. Without this feature, this extension has some [[performance and behavior problems|Problems with disabling the feature "out of process extensions"]].~~
 
-* [1406533](https://bugzilla.mozilla.org/show_bug.cgi?id=1406533): Fix black borders around extension panels with webext-oop enabled in Linux. This is the last blocker of webext-oop on Linux.
+~~* [1406533](https://bugzilla.mozilla.org/show_bug.cgi?id=1406533): Fix black borders around extension panels with webext-oop enabled in Linux. This is the last blocker of webext-oop on Linux.~~
 
 [1271047](https://bugzilla.mozilla.org/show_bug.cgi?id=1271047): Open extension dialogs at specified position. The extension can fix the position afterwards, but it causes flashing.
 
