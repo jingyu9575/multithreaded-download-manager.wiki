@@ -285,3 +285,87 @@ button.task-action:last-child:hover {
 	font-weight: bold;
 }
 ```
+
+---
+
+<img src="https://user-images.githubusercontent.com/8923139/77172027-9c305d80-6abd-11ea-9cc2-84c2e6cdaa38.png" width="500">
+
+```css
+body:not(section) {
+	background-color: #EDF5FC;
+}
+
+.task:hover {
+	background-color: #F7FAFC;
+}
+
+.summary-row>button:active,
+.summary-row>button:focus,
+#toolbar>button:active,
+#toolbar>button:focus {
+	outline: none !important;
+}
+
+.task {
+	color: #2F2F2F;
+	padding: 10px 8px;
+	border-bottom: 2px solid #CEDFF2;
+}
+
+.task:last-child {
+	border-bottom: 0px;
+}
+
+.progress-canvas {
+	background-color: #DBDAD5;
+	filter: brightness(1.1) contrast(0.9);
+	border: 1px solid #A3A08F;
+	border-radius: 3px;
+}
+
+.summary-row {
+	margin-bottom: 4px;
+}
+
+.summary-row>button {
+	color: #FFFFFF;
+	padding: 3px;
+	margin-left: 3px;
+	border-radius: 2px;
+	background-color: #4C8DF5;
+}
+
+button.task-action:hover {
+	color: #FFFFFF;
+}
+
+.summary-row>button:not([disabled]):hover {
+	background-color: #268C2E;
+}
+
+button.task-action:last-child {
+	background-color: #FF9245;
+}
+
+button.task-action:last-child:hover {
+	background-color: #FE4A45;
+}
+
+#toolbar {
+	background: rgb(15, 96, 204);
+	background: linear-gradient(0deg, rgba(15, 96, 204, 1) 0%, rgba(32, 115, 220, 1) 50%, rgba(66, 137, 225, 1) 100%);
+}
+
+#toolbar>button {
+	color: #EBEBEB;
+}
+
+#toolbar>button[disabled] {
+	color: #B3B3BE;
+}
+
+.average-speed {
+	color: #9E722B;
+	font-weight: bold;
+}
+```
